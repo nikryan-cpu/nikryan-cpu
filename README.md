@@ -1,6 +1,6 @@
 ## About me
 
-I'm a Computer Science and Mathematics student interested in deep learning, generative models and reinforcement learning. I like testing whether a more complex model actually improves on a simple baseline.
+I'm a Computer Science and Mathematics student interested in deep learning, generative models and reinforcement learning.
 
 ## Selected projects
 
